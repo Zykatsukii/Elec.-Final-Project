@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ayaka-themed portfolio website - Elegant design with frost aesthetic">
+    <title> My Portfolio</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ========== HEADER & NAVIGATION ========== -->
+    <header class="fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#home">
+                    <i class="bi bi-snow2"></i> Frosty Web
+                </a>
+                
+                <!-- Mobile Hamburger Menu -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">Skills</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main>
+        <!-- HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <h1 class="hero-title">Mark Khestelle <span class="text-gradient">Sambrano</span></h1>
+                        <h2 class="hero-subtitle">Developer</h2>
+                        <p class="hero-text">Aspiring Web Developer"</p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary btn-lg" id="viewWorkBtn">View My Work</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-image-wrapper">
+                            <img src="images/prof.jpg" 
+                                 alt="Ayaka Profile" class="img-fluid rounded-circle">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="about-image-wrapper">
+                            <img src="images/prof.jpg" 
+                                 alt="Ayaka Profile" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <article class="about-content">
+                            <h3>Frostbloom Web Developer</h3>
+                            <p>Hello! I'm a aspiring developer with an IT heart and a creative mindset.
+                                I love the challenge of turning ideas into interactive, responsive 
+                                websites that look great on every screen. From frontend animations 
+                                to backend logic, I enjoy every part of the process—always learning, 
+                                always coding, and always aiming to build something meaningful.</p>
+
+                          
+                            <div class="row mt-4">
+                                <div class="col-md-6">
+                                    <div class="about-detail">
+                                        <h4><i class="bi bi-calendar-check"></i> Experience</h4>
+                                        <p>4+ Years Studying Web Development</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="about-detail">
+                                        <h4><i class="bi bi-award"></i> Focus</h4>
+                                        <p>Frontend & Backend</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+                <div class="row">
+                    <!-- Frontend Development -->
+                    <div class="col-md-6">
+                        <article class="skill-category">
+                            <h3><i class="bi bi-code-slash"></i> Frontend Development</h3>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML5 & CSS3</span>
+                                    <span>96%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" data-width="96%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>JavaScript (ES6+)</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" data-width="88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React.js</span>
+                                    <span>82%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" data-width="82%"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Back End -->
+                    <div class="col-md-6">
+                        <article class="skill-category">
+                            <h3><i class="bi bi-palette"></i> Back End Developmet</h3>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>PHP</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" data-width="90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Laravel</span>
+                                    <span>48%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" data-width="48%"></div>
+                                </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="row">
+                    <!-- Project 1 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <article class="project-card">
+                            <div class="project-img-wrapper">
+                                <img src="images/html pure.png" 
+                                     alt="Frost E-commerce" class="project-img">
+                            </div>
+                            <div class="project-content">
+                                <h3>Basic Portfolio Without Design</h3>
+                                <p>Prelim Lab Act 1 in Elective 3</p>
+                                <div class="project-links">
+                                    <a href="https://zykatsukii.github.io/html-portfolio/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary">View Demo</a>
+                                    <a href="https://github.com/Zykatsukii/html-portfolio.git" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">GitHub</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <article class="project-card">
+                            <div class="project-img-wrapper">
+                                <img src="images/act 1.png" 
+                                     alt="Cryo Dashboard" class="project-img">
+                            </div>
+                            <div class="project-content">
+                                <h3>Basic Portfolio With Design</h3>
+                                <p>Midterm Lab Act 1 in Elective 3</p>
+                                <div class="project-links">
+                                    <a href="https://zykatsukii.github.io/Elec_-ACT1/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary">View Demo</a>
+                                    <a href="https://github.com/Zykatsukii/Elec_-ACT1.git" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">GitHub</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <article class="project-card">
+                            <div class="project-img-wrapper">
+                                <div class="image-carousel" id="bookingCarousel">
+                                    <div class="carousel-container">
+                                        <img src="images/Booking.png" 
+                                             alt="Booking Project 1" class="project-img carousel-img active">
+                                        <img src="images/Booking1.png" 
+                                             alt="Booking Project 2" class="project-img carousel-img">
+                                    </div>
+                                    <!-- Navigation Buttons -->
+                                    <button class="carousel-btn carousel-prev" aria-label="Previous image">
+                                        <i class="bi bi-chevron-left"></i>
+                                    </button>
+                                    <button class="carousel-btn carousel-next" aria-label="Next image">
+                                        <i class="bi bi-chevron-right"></i>
+                                    </button>
+                                    <!-- Indicators -->
+                                    <div class="carousel-indicators">
+                                        <span class="indicator active" data-slide="0"></span>
+                                        <span class="indicator" data-slide="1"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <h3>Boooking System</h3>
+                                <p>Summer Class Final Project</p>
+                                <h5>The free trial on Railway has ended, so the website is no longer accessible. </h5>
+                                <div class="project-links">
+                                    <a href="https://sambrano-production.up.railway.app" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary">View Demo</a>
+                                    <a href="https://github.com/Zykatsukii/Summer-FP.git" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">GitHub</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Contact Me</h2>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <article class="contact-info">
+                            <h3>Get In Touch</h3>
+                            <p>Feel free to reach out for collaborations or just to discuss web development and design!</p>
+                            
+                            <div class="contact-details">
+                                <div class="contact-item">
+                                    <i class="bi bi-envelope"></i>
+                                    <div>
+                                        <h4>Email</h4>
+                                        <p>marksambrano@gmail.com</p>
+                                    </div>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="bi bi-geo-alt"></i>
+                                    <div>
+                                        <h4>Location</h4>
+                                        <p>Mangaldan</p>
+                                    </div>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="bi bi-phone"></i>
+                                    <div>
+                                        <h4>Phone</h4>
+                                        <p>09387719678</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="social-links">
+                                <h4>Connect with me</h4>
+                                <div class="social-icons">
+                                    <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                                    <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                                    <a href="#" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <article class="contact-form">
+                            <h3>Send a Message</h3>
+                            <form id="contactForm">
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Subject</label>
+                                    <input type="text" class="form-control" id="subject" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                            </form>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2025 Frostbloom Portfolio. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>Made with <i class="bi bi-snow"></i> and elegance</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" aria-label="Back to top">
+        <i class="bi bi-arrow-up-circle"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
